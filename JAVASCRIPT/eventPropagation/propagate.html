@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event propagation</title>
+    <style>
+         *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+         }
+
+         main{
+            height: 100vh;
+            background: linear-gradient(skyblue,white);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+         }
+
+         .outer{
+            height: 70%;
+            width: 70%;
+            background-color: red;
+              display: flex;
+            justify-content: center;
+            align-items: center;
+         }
+         .middle{
+            height: 70%;
+            width: 70%;
+            background-color: yellow;
+              display: flex;
+            justify-content: center;
+            align-items: center;
+         }
+         .inner{
+            height: 70%;
+            width: 70%;
+            background-color: green;
+              display: flex;
+            justify-content: center;
+            align-items: center;
+         }
+    </style>
+</head>
+<body>
+    
+    <main>
+         <div class="outer">
+            <div class="middle">
+                <div class="inner"></div>
+            </div>
+         </div>
+    </main>
+
+    <ul>
+        <li>html</li>
+        <li>css</li>
+        <li>js</li>
+        <li>react</li>
+    </ul>
+
+    <script src="./propagate.js"></script>
+</body>
+</html>
