@@ -1,0 +1,136 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f5f3ff, #fdf2f8);
+}
+
+.outer {
+    width: 100%;
+    max-width: 440px;
+    padding: 42px 36px;
+    background: #ffffff;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(30, 41, 59, 0.10);
+}
+
+.outer h1 {
+    margin-bottom: 30px;
+    color: #111827;
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: -1px;
+    text-transform: capitalize;
+}
+
+.outer form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.outer input {
+    width: 100%;
+    height: 52px;
+    padding: 0 16px;
+    color: #111827;
+    font-family: inherit;
+    font-size: 14px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.outer input::placeholder {
+    color: #9ca3af;
+    text-transform: capitalize;
+}
+
+.outer input:hover {
+    border-color: #c7d2fe;
+}
+
+.outer input:focus {
+    background: #ffffff;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.outer button {
+    width: 100%;
+    height: 52px;
+    margin-top: 6px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.22);
+    transition: all 0.25s ease;
+}
+
+.outer button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(99, 102, 241, 0.32);
+}
+
+.outer button:active {
+    transform: translateY(0);
+}
+
+.outer section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 26px;
+    font-size: 13px;
+}
+
+.outer section p {
+    color: #6b7280;
+}
+
+.outer section a {
+    color: #4f46e5;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.outer section a:hover {
+    color: #7c3aed;
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .outer {
+        padding: 32px 24px;
+        border-radius: 16px;
+    }
+
+    .outer h1 {
+        font-size: 28px;
+    }
+}
+
