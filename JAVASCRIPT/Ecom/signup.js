@@ -19,7 +19,8 @@ form.addEventListener("submit",(e)=>{
         id : Date.now(),
         name : sName,
         email : sEmail,
-        pass : sPass
+        pass : sPass,
+        cart : []
     }
 
     //! we have to take existing Users from the localstorage 
@@ -37,7 +38,6 @@ form.addEventListener("submit",(e)=>{
 
     location.href = "./login.html"
 })
-
 
 
 

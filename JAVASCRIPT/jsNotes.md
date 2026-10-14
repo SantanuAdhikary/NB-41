@@ -1716,3 +1716,401 @@ for(let key in ob)
      console.log(x)  
  }
 ```
+
+
+## DOM (Document Object Model)
+
+
+diagram
+
+**BOM**
+
+* BOM stands for Browser Object Model that contains global object *window*.
+
+**what is window object**
+
+* The window object is the root global object in client-side JavaScript, representing the browser window or tab that runs the code.
+
+**what is DOM**
+
+* DOM stands for *Document Object Model* , it is used to interact and manipulate the UI.
+
+**what is document**
+
+* it is the object that is main entry node in DOM.
+* in document object our html code is stored as object.
+* by using this document we can access all our html elements.
+
+
+### How to Target elements from js
+
+
+**1. document.getElementById()**
+    
+  * this method targets only one element.
+  * here we have to pass the `id` of the element which we want to target as a parameter.
+
+  ```html    
+        <p id="para1"> i am para1 </p>
+        <p > i am para2 </p>
+        <p > i am para3 </p>
+  ```  
+
+  ```js
+          let para1 = document.getElementById("para1");
+    
+  ```
+
+  **2. document.getElementsByTagName()**
+
+   * this method will target all the elements having same tagname.
+   * it will return one HTMLCollection , that behaves like array.
+   * now if we want to take any of the elmement we have to use index.
+
+   ```js
+        let paragraphs = document.getElementsByTagName("p");
+        let secondPara = paragraphs[1];
+        console.log(paragraphs);
+        console.log(secondPara);
+   ```
+
+   **3. document.getElementsByClassName()**
+
+   * this method is used to target the element based on classname. 
+   * it will return one HTMLCollection. 
+
+   **4. document.querySelector()**
+
+   * in this method we can pass `id`, `class` and `tagname`. 
+   * it will target only the first element. 
+   * for applying id we have to give `#` and for applying class we have to give `.` for tagname name of the tag.
+
+   **5. querySelectorAll()**
+
+   * by using this method we can target by the selectors(id/class/tag) and it will target all the elements.
+
+
+
+### How to apply CSS from js 
+
+
+syntax: 
+             element.style.cssproperty = "value"
+
+  ```html
+         <p> this is first para </p>
+         <p> this is second para </p>
+  ```
+
+  ```js
+         let firstPara = document.querySelector("p");
+
+         firstPara.style.backgroundColor = "pink";
+         firstPara.style.color = "green";
+  ```
+
+
+### innerText and innerHTML 
+
+```html
+
+        <div class="box1">
+               <h2> i am box1 </h2>
+               <p> how are you </p>
+        </div>
+       
+       <div class = "box2">
+
+       </div>
+```
+
+**innerText**
+   
+   * it will give the content of any tags in text.
+
+  ```js
+       let box1 = document.querySelector(".box1")
+       console.log(box1.innerText);  
+
+       /* i am box1
+        how are you */
+  ```
+
+**innerHTML**
+
+  * it will give the content with tags.
+
+  ```js
+        console.log(box1.innerHTML);
+
+      /*
+        <h2> i am box1 </h2>
+        <p> how are you </p>
+       */
+  ```
+
+###  how to add and remove the class 
+
+**classList**
+    
+  * by using this `classList`  property we can get to know what are the classes are present in any element.
+
+**classList.add()**
+
+  * it is used to add any new class in the element.
+
+**classList.remove()**
+
+  * it is used to remove any existing class from the element.
+
+```html
+  
+     <div class="card dark">
+
+     </div>
+```
+
+  ```js
+         let card = document.querySelector(".card");
+         card.classList.remove("dark")
+         card.classList.add("light")
+  ```
+
+### How to create any element from js 
+
+**document.createElement()**
+   
+   * this method is used to create element.
+   * then we can write content inside that , we can apply css.
+   * but this element will not display on the UI.
+
+   * for displaying we have 4 methods. 
+
+**append()** : it helps to insert the element at the end.
+**prepend()** : it helps to insert the element at the starting.
+**before()** : it display the element before the targetted element.
+**after()** : it display the element after the targetted element.
+
+```html
+              <ol>
+                   <li>sql</li>
+                   <li>java</li>
+                   <li>mt</li>
+              </ol>
+```
+
+```js
+          let sub1 = document.createElement("li")
+          sub1.innerText = "python";
+
+          let sub2 = document.createElement("li")
+          sub2.innerText = "html";
+
+          let sub3 = document.createElement("li")
+          sub3.innerText = "css";
+
+          let sub4 = document.createElement("li")
+          sub3.innerText = "js";
+
+          let ol = document.querySelector("ol")
+
+          ol.append(sub1)
+          ol.prepend(sub2)
+          ol.before(sub3)
+          ol.after(sub4)
+```
+
+output:
+
+      css 
+         1.html
+         2.sql
+         3.java
+         4.mt
+         5.pyton
+      js
+
+## events in javascript 
+
+* any action we are performing on UI is called event.
+
+* we can handle the event by using *event handler* and *event listener*
+
+**main types of event**
+
+ 1. *mouse event*
+ 2. *keyboard event*
+ 3. *form event*
+ 4. *window event*
+
+
+### How to handle events by Event Handler
+
+```js
+      let myInfo = ()=>{
+           console.log("my name is santanu , i am a fullstack developer");
+      }
+```
+
+```html
+         <button onclick="myInfo()"> Get My Information</button>
+         
+```
+
+### can we write multiple event in same element ? 
+
+ * yes.
+
+ **note**
+      we can apply multiple event in the same element but the event should be different.
+
+```html
+         <div  onmouseover="fun1()" onmouseout="fun2()">
+              <h2> applying mulitple events</h2>
+         </div>
+```
+
+###  Event Types 
+
+
+####  Keyboard Events 
+      - keydown: Triggered when a key is pressed down. 
+      - keyup: Triggered when a key is released. 
+      - keypress: Triggered when a key is pressed (deprecated, use keydown or keyup). 
+ 
+####  Mouse Events 
+      - click: Triggered when an element is clicked. 
+      - dblclick: Triggered when an element is double clicked. 
+      - mouseover: Triggered when the mouse pointer is over an element. 
+      - mousemove : Triggered when mouse is moved on the element
+      - mouseleave : Triggered when mouse is taken out from the element.
+ 
+####  Form Events 
+      - submit: Triggered when a form is submitted. 
+      - focus: Triggered when an element receives focus. 
+      - blur: Triggered when an element loses focus. 
+      - change: Triggered when the value is changed in the input / select tag.
+
+####  Window Events 
+
+     - load: Fires when the entire web page has finished loading, including all dependent resources like stylesheets, scripts, and images.
+     
+     - resize: Triggers instantly whenever the user adjusts the width or height of the browser window.
+     
+     - scroll: Fires continuously as the user scrolls up or down through the document page.
+
+
+### What is Event Listener
+
+An event listener is a JavaScript function that waits for a specific action to happen on a webpage and then runs code in response.
+
+#### How to Write an Event Listener
+
+The modern standard way to attach a listener to an HTML element is by using the **addEventListener() method**.
+
+It requires two primary pieces of information:
+
+   *1. The event type:* The specific action you are listening for (e.g., 'click', 'keydown', 'submit').
+
+   *2. The callback function:* The exact JavaScript code you want to execute when that action occurs.
+
+
+```js
+       // 1. Select the HTML element
+     const button = document.querySelector('.submit-btn');
+
+      // 2. Attach the event listener
+
+    button.addEventListener('click', (event) => {
+      
+      console.log('The button was clicked!');
+    });
+
+```
+
+### what is event Object (e)
+
+* When an event occurs, the browser automatically creates a special event object and passes it as an argument into your callback function (often written simply as e or event).
+
+* This object acts like a data report containing useful details about what just happened:
+
+**e.target:** Identifies exactly which element was interacted with.
+
+**e.key:** Identifies which exact key was pressed during a keyboard event.
+
+**e.type:** Identifies which event has occured on the element.
+
+**e.preventDefault()**: A highly useful method inside the object that stops the browser's default behavior (such as stopping a form from reloading the page when submitted).
+
+
+#### advantage of  addEventListener? (Benefits)
+
+Older legacy code used inline HTML attributes (like <button onclick="myFunction()">) to handle actions. Modern event listeners are preferred for several reasons:
+
+* *Separation of Concerns:* Keeps your HTML clean and keeps your logic entirely inside your JavaScript files.
+
+* *Multiple Listeners:* You can attach multiple independent event listeners to the exact same element without them overwriting each other.
+
+* *Easy Cleanup:* we can dynamically remove a listener later using removeEventListener(), which helps optimize computer memory.
+
+
+### What is  Event Propagation
+
+Event propagation defines the order in which events are handled.
+
+   **1. Capturing Phase:** The event travels down from the very top (window) to the target element.
+  **2. Target Phase:** The event arrives directly at the specific element you interacted with.
+   **3. Bubbling Phase:** The event travels all the way back up from the target element to the very top.
+
+
+#### Event Bubbling (The Default)
+
+Event bubbling means that when an event happens on an element, it first runs the handlers on that element, then on its parent, and then all the way up its ancestors like a bubble rising in water.
+
+
+##### How to Stop It
+
+```js
+button.addEventListener('click', (e) => {
+  e.stopPropagation(); // The bubble stops here; the parent div will never know this click happened.
+  console.log('Button clicked!');
+});
+
+```
+
+####  Event Capturing 
+
+* Event capturing is the exact opposite of bubbling. 
+* The event starts at the top-level window object and trickles downwards through the HTML elements until it reaches the target.
+
+##### How to Use It
+
+```js
+
+parent.addEventListener('click', () => {
+  console.log('Parent caught it during CAPTURING');
+}, true); 
+
+```
+
+
+#### What is  Event Delegation 
+
+* Event delegation is a highly efficient design pattern made possible because event bubbling exists.
+
+* Instead of attaching individual event listeners to dozens of specific child items, we can attach one single listener to a shared parent element.
+
+* When a child is interacted with, the event bubbles up to the parent, and you use the event.target property to identify exactly which child started it.
+
+
+```js
+      let ol = document.querySelector("ol")
+
+      ol.addEventListener("click",(e)=>{
+
+          console.log(e.target.innerText)
+          
+          inner.innerHTML = `<h1>${e.target.innerText}</h1>`
+      })
+```
+
