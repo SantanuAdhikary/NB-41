@@ -1,0 +1,13 @@
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+nav{
+  height: 100px;
+  background-color: #222;
+  color:white;
+  padding: 20px;
+}
