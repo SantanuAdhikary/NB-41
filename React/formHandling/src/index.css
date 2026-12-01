@@ -1,0 +1,99 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+  height: 100px;
+  display: flex;
+  padding: 0 10%;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color:white;
+}
+nav button{
+  padding: 10px;
+  width: 150px;
+  font-size: 18px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px solid white;
+  background-color: transparent;
+  color: white;
+}
+
+nav button:hover{
+  background-color: #666;
+  color:white;
+  transform: scale(1.05);
+}
+
+
+main{
+  min-height: calc( 100vh - 100px);
+  background-color: #f4f4f4;
+  display : flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:25px;
+}
+main h2{
+  text-transform: capitalize;
+  letter-spacing: 1.5px;
+  font-size: 45px;
+}
+form{
+  width: 350px;
+  background-color: white;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0px 6px 10px rgba(0,0,0,0.7);
+}
+
+form input{
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+form button{
+  display: block;
+   padding: 10px;
+  width: 150px;
+  font-size: 18px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px solid white;
+  background-color: black;
+  color: white;
+  margin: 0 auto;
+}
+
+
+
+.dark{
+  background-color: #222;
+  color:white;
+}
+.dark form{
+  background-color: #333;
+  border: 2px solid white;
+}
+.dark input{
+  background-color: #444;
+  color: white;
+  letter-spacing: 1.5px;
+  
+}
+.dark input::placeholder{
+  color:white;
+}
