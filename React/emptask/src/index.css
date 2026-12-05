@@ -1,0 +1,185 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main{
+  height: 100vh;
+  background: linear-gradient(violet,purple);
+  display: grid;
+  grid-template-columns: 1.5fr 2fr;
+  padding: 30px;
+}
+
+main > .left{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap:30px;
+}
+
+.left > h1{
+  font-size: 55px;
+  text-shadow: 2px 3px 4px black;
+  color:white;
+  letter-spacing: 3px;
+}
+
+form{
+  background-color: white;
+  width: 70%;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+form > input{
+  display: block;
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 18px;
+  width: 100%;
+  border-radius: 10px;
+  outline: none;
+  border: 1px solid violet;
+}
+
+input:focus{
+  border: 2px solid purple;
+}
+
+form > button{
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(purple,violet);
+  color:white;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  font-weight: bold;
+}
+
+form button:hover{
+  transform: scale(1.02);
+}
+
+
+.right{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:30px;
+}
+
+.right > h1{
+  text-transform: capitalize;
+  font-size: 55px;
+  text-shadow: 2px 3px 4px black;
+  color:white;
+  letter-spacing: 3px;
+}
+
+
+.right > table{
+  width: 80%;
+  background-color: white;
+}
+
+
+
+.right > table{
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table thead{
+  background: linear-gradient(purple,violet);
+  color: white;
+}
+
+table th{
+  padding: 15px;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+table td{
+  padding: 12px;
+  text-align: center;
+  font-size: 17px;
+  border-bottom: 1px solid violet;
+}
+
+table tbody tr:hover{
+  background-color: #f3e5f5;
+}
+
+table td button{
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.edit{
+  background-color: green;
+}
+.delete{
+  background-color: crimson;
+}
+
+
+table td button:hover{
+  transform: scale(1.05);
+}
+
+@media (max-width: 900px){
+  main{
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 40px;
+  }
+
+  .left > h1,
+  .right > h1{
+    font-size: 40px;
+  }
+
+  form{
+    width: 90%;
+  }
+
+  .right > table{
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px){
+  main{
+    padding: 15px;
+  }
+
+  .left > h1,
+  .right > h1{
+    font-size: 30px;
+  }
+
+  .right{
+    overflow-x: auto;
+    align-items: flex-start;
+  }
+
+  .right > table{
+    min-width: 550px;
+  }
+}
