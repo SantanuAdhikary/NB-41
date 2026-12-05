@@ -1,0 +1,100 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav{
+  display: flex;
+  height: 100px;
+  padding: 0 10%;
+  background-color: #333;
+  color:white;
+  justify-content: space-between;
+  align-items: center;
+}
+nav > button{
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: orangered;
+  color:white;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+main{
+  height: calc(100vh - 100px);
+  background: linear-gradient(skyblue,white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap:20px;
+  align-items: center;
+}
+main > header{
+  width: 400px;
+  display: flex;
+  gap:10px;
+}
+header > input{
+  flex-basis: 80%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  letter-spacing: 1.5px;
+}
+header > button{
+  flex-basis: 20%;
+  border-radius: 8px;
+  border: none;
+  background-color: greenyellow;
+  font-weight: bold;
+}
+main > section{
+  width: 400px;
+  height: 400px;
+  background-color: white; 
+  padding: 20px 40px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.6);
+  overflow: auto;
+}
+section > h1{
+  text-align: center;
+}
+
+::-webkit-scrollbar{
+  display: none;
+}
+section > li{
+  font-size: 20px;
+  font-weight: bold;
+  background-color: lightgrey;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap:5px;
+}
+section button{
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+  font-size: 18px;
+}
+section button:hover{
+  transform: scale(1.05);
+}
+section li button:nth-child(1)
+{
+  background-color: lightgreen;
+}
+section li button:nth-child(2)
+{
+  background-color: lightcoral;
+}
