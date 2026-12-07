@@ -1,0 +1,35 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+main{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:25px;
+}
+main >h1{
+  font-size: 50px;
+  letter-spacing: 3px;
+}
+button{
+  padding: 10px;
+  width: 200px;
+  border-radius: 10px;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.dark{
+  background-color: #333;
+  color:white;
+  transition-duration:1s;
+}
+.light{
+  transition-duration:1s;
+}
