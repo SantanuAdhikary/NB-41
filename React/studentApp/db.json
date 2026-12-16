@@ -1,0 +1,45 @@
+{
+  "students": [
+    {
+      "sname": "virat",
+      "email": "virat@gmail.com",
+      "phNo": "9876543210",
+      "gender": "male",
+      "age": "27",
+      "stream": "cse",
+      "sem": "5",
+      "id": "TQUQyfbWiHA"
+    },
+    {
+      "sname": "monica",
+      "email": "monica@gmail.com",
+      "phNo": "9087654321",
+      "gender": "female",
+      "age": "19",
+      "stream": "eee",
+      "sem": "5",
+      "id": "iev3Y6kdzFk"
+    },
+    {
+      "sname": "raina",
+      "email": "raina@gmail.com",
+      "phNo": "1221344356",
+      "gender": "male",
+      "age": "20",
+      "stream": "bsc",
+      "sem": "2",
+      "id": "1DrJbx_nNAk"
+    },
+    {
+      "sname": "bumrah",
+      "email": "bumrah@gmail.com",
+      "phNo": "8899776655",
+      "gender": "male",
+      "age": "21",
+      "stream": "it",
+      "sem": "5",
+      "id": "_SB7wegofx4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

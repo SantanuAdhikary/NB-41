@@ -1,0 +1,188 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+  height: 100px;
+  padding: 0px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  color:white;
+}
+
+nav ul{
+  display: flex;
+  gap:30px;
+
+}
+
+nav ul a{
+  text-decoration: none;
+  font-size: 19px;
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  color: white;
+  font-weight: bold;
+}
+
+.studentContainer{
+  min-height: 100vh;
+  background:linear-gradient(145deg, #333, #111);
+  display: flex;
+  padding: 20px 10%;
+  justify-content: space-between;
+  gap:20px;
+}
+
+.studentContainer > .stuCard{
+  width: 350px;
+  background-color: #f3f4fb;
+  height: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  transition-duration: 0.5s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+}
+
+.studentContainer > .stuCard:hover{
+  transform: translateY(-7px) scale(1.03);
+}
+
+.stuCard > p:nth-child(1)
+{
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 1.6px;
+  
+}
+.stuCard > p:nth-child(2)
+{
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1.6px;
+
+}
+.stuCard > p:nth-child(3)
+{
+  font-size: 20px;
+  font-weight: bold;
+  color:#444;
+  letter-spacing: 1.6px;
+
+}
+.stuCard > p:nth-child(4)
+{
+  font-size: 20px;
+  font-weight: bold;
+  color:#52674f;
+  letter-spacing: 1.6px;
+
+}
+
+.stuCard footer{
+  display: flex;
+  /* border: 2px solid; */
+  width: 100%;
+  justify-content: space-between;
+}
+
+.stuCard footer > button{
+  padding: 10px;
+  width: 120px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+}
+
+.stuCard footer > button:hover{
+  background-color: darkred;
+  color: white;
+}
+
+footer > button:nth-child(1)
+{
+  background-color: lightgreen;
+}
+footer > button:nth-child(2)
+{
+  background-color: lightcoral;
+}
+
+
+
+/* addStudent page */
+
+.addContainer{
+  min-height: 100vh;
+  background: linear-gradient(145deg,#555,#111);
+  color:white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap:30px;
+}
+
+.addContainer > form{
+  width: 400px;
+  background-color: #333;
+  padding: 20px 40px;
+  height: 480px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+
+.addContainer > form input{
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 18px;
+  letter-spacing: 1.4px;
+}
+
+.addContainer button{
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+
+.studentPage{
+  height:  calc(100vh - 100px);
+  background: linear-gradient(#111,#f3f4fb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.studentPage > .stuCard{
+  width: 70%;
+  height: 200px;
+  background-color: #f3f4fb;
+  padding: 20px 40px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  grid-auto-rows: 100%;
+  gap: 10px;
+}
+
+.stuCard > h2{
+  border: 1px solid #ccc;
+  height: 100%;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 3px 4px rgba(0,0,0,0.8);
+}
