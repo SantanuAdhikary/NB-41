@@ -21,7 +21,7 @@ const App = () => {
                  <Route path='/' element={<AddStudent/>}></Route>
                  <Route path='/students' element={<Students/>}></Route>
                  <Route path='/students/:id' element={<Student/>}></Route>
-                 <Route path='/edit' element={<EditStudent/>}></Route>
+                 <Route path='/edit/:id' element={<EditStudent/>}></Route>
           </Routes>
        </BrowserRouter>
     </>

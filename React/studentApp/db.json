@@ -1,21 +1,11 @@
 {
   "students": [
     {
-      "sname": "virat",
-      "email": "virat@gmail.com",
-      "phNo": "9876543210",
-      "gender": "male",
-      "age": "27",
-      "stream": "cse",
-      "sem": "5",
-      "id": "TQUQyfbWiHA"
-    },
-    {
       "sname": "monica",
       "email": "monica@gmail.com",
       "phNo": "9087654321",
       "gender": "female",
-      "age": "19",
+      "age": "18",
       "stream": "eee",
       "sem": "5",
       "id": "iev3Y6kdzFk"
@@ -25,7 +15,7 @@
       "email": "raina@gmail.com",
       "phNo": "1221344356",
       "gender": "male",
-      "age": "20",
+      "age": "24",
       "stream": "bsc",
       "sem": "2",
       "id": "1DrJbx_nNAk"
