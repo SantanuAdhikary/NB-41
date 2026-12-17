@@ -1,6 +1,7 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import { toast } from 'react-toastify'
 
 const EditStudent = () => {
 
@@ -56,7 +57,9 @@ const EditStudent = () => {
 
               await axios.put(`http://localhost:3000/students/${id}`,students)
 
-                alert("student data updated ")
+                 toast.success("student data updated " ,{
+                  autoClose : 500
+                 })
 
                 navigate("/students")
 

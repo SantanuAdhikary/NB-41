@@ -4,6 +4,7 @@ import Students from './pages/Students'
 import AddStudent from './pages/AddStudent'
 import EditStudent from './pages/EditStudent'
 import Student from './pages/Student'
+import { ToastContainer } from 'react-toastify'
 
 const App = () => {
   return (
@@ -23,6 +24,8 @@ const App = () => {
                  <Route path='/students/:id' element={<Student/>}></Route>
                  <Route path='/edit/:id' element={<EditStudent/>}></Route>
           </Routes>
+
+           <ToastContainer />
        </BrowserRouter>
     </>
   )

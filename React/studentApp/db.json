@@ -11,24 +11,24 @@
       "id": "iev3Y6kdzFk"
     },
     {
-      "sname": "raina",
-      "email": "raina@gmail.com",
-      "phNo": "1221344356",
+      "sname": "shathesh",
+      "email": "shathesh@gmail.com",
+      "phNo": "9182736450",
       "gender": "male",
-      "age": "24",
-      "stream": "bsc",
-      "sem": "2",
-      "id": "1DrJbx_nNAk"
+      "age": "22",
+      "stream": "me",
+      "sem": "1",
+      "id": "Hm6yVMiefkA"
     },
     {
       "sname": "bumrah",
       "email": "bumrah@gmail.com",
-      "phNo": "8899776655",
+      "phNo": "9876543210",
       "gender": "male",
-      "age": "21",
-      "stream": "it",
-      "sem": "5",
-      "id": "_SB7wegofx4"
+      "age": "25",
+      "stream": "bsc",
+      "sem": "7",
+      "id": "fu6JWKRZJtg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -1,6 +1,7 @@
 import axios from "axios";
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { toast } from "react-toastify";
 
 const Students = () => {
   let [studentData, setStudentData] = useState([]);
@@ -24,6 +25,9 @@ const Students = () => {
   let handleDelete = async (id) => {
     try {
       await axios.delete(`http://localhost:3000/students/${id}`);
+         toast.success("student data deleted " ,{
+                        autoClose : 500
+                       })
       getData();
     } catch (err) {
       console.log(err);

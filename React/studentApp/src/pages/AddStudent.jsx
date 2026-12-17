@@ -1,6 +1,7 @@
 import axios from 'axios'
 import React, { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { toast } from 'react-toastify'
 
 const AddStudent = () => {
 
@@ -36,7 +37,9 @@ const AddStudent = () => {
 
               await axios.post("http://localhost:3000/students",students)
 
-                alert("form submitted")
+                 toast.success("student data added " ,{
+                        autoClose : 500
+                       })
 
                 navigate("/students")
 
