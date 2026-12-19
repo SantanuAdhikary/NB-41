@@ -9,6 +9,7 @@ const App = () => {
     <>
            <BrowserRouter>
                <nav>
+                 <h2>app</h2>
                    <ul>
                        <Link to="/">products</Link>
                        <Link to="/users">users</Link>
