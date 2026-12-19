@@ -7,10 +7,10 @@ const ProductPage = () => {
          console.log(data)
 
   return (
-    <div>
+    <div className='productContainer'>
         {
              data.map((ele)=>{
-                return <div key={ele.id}>
+                return <div key={ele.id} className='productCard'>
                        <p>{ele.title}</p>
                 </div>
              })
