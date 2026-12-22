@@ -75,3 +75,33 @@ main{
   transform: translateY(-5px);
   box-shadow: 2px 3px 5px #111;
 }
+
+
+.about{
+  min-height: 90vh;
+  background-color: skyblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:40px;
+}
+
+.about > header , .about > article{
+  height: 200px;
+  width: 400px;
+  background-color: azure;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:15px;
+}
+
+.about button{
+  padding: 5px 15px;
+  border-radius: 5px;
+  font-size: 18px;
+}
