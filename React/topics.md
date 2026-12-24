@@ -32,3 +32,6 @@
 3. pagination
 4. Accordion 
 5. studentApp 
+6. searchApp
+7. weatherApp
+8. newsApp
