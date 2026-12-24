@@ -1,0 +1,51 @@
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+main{
+  min-height: 100vh;
+  background-color: bisque;
+  display: flex;
+  justify-content: space-around;
+  gap:30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+main .card{
+  height: 250px;
+  width: 350px;
+  background-color: white;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:5px;
+  padding: 20px;
+  box-shadow: 2px 4px 8px rgba(0,0,0,0.6);
+
+}
+
+.card img{
+  height: 100px;
+}
+
+header{
+  height: 80px;
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header input{
+  width: 50%;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 10px;
+  letter-spacing: 1.4px;
+}
