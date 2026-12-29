@@ -1,0 +1,33 @@
+{
+  "expences": [
+    {
+      "expenceName": "maggie",
+      "amount": "30",
+      "category": "food",
+      "time": "2026-12-27",
+      "id": "M-B32lH9Puc"
+    },
+    {
+      "expenceName": "travel",
+      "amount": "200",
+      "category": "transport",
+      "time": "2026-12-25",
+      "id": "e3zuHELRR-s"
+    },
+    {
+      "expenceName": "avengers",
+      "amount": "150",
+      "category": "entertainment",
+      "time": "2026-12-20",
+      "id": "lk9lJFW-RD0"
+    },
+    {
+      "expenceName": "idli",
+      "amount": "60",
+      "category": "food",
+      "time": "2026-12-28",
+      "id": "s4On2XngGPo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
